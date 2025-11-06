@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/aayushkumar-999/aayushkumar-999/main/banner.png" alt="Aayush Kumar Banner" width="100%" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Aayush Kumar</h1>
 <h3 align="center">🔥 Turning Caffeine & Code into Real-World Impact | Backend & AI Enthusiast</h3>
 
