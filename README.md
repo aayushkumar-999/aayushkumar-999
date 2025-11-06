@@ -42,12 +42,17 @@
 
 #### 🔥 Contribution Streak
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=aayushkumar-999&theme=radical&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aayushkumar-999&theme=radical&hide_border=true" alt="Aayush Kumar's GitHub Streak" />
 </p>
 
 #### 📈 Profile Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aayushkumar-999&show_icons=true&theme=radical&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=aayushkumar-999&show_icons=true&theme=radical&hide_border=true" alt="Aayush Kumar's GitHub Stats" />
+</p>
+
+#### 💻 Most Used Languages
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aayushkumar-999&layout=compact&theme=radical&hide_border=true" alt="Aayush Kumar's Top Languages" />
 </p>
 
 ---
